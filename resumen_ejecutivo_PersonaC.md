@@ -1,7 +1,6 @@
 # Resumen Ejecutivo — Parte 3: Recomendador de Ingredientes ("¿Te falta algo?")
 
-**Para:** Equipo de Producto de *Olla Inteligente* (e integración en el Informe Ejecutivo por Persona B)  
-**Responsable:** Persona C  
+**Para:** Equipo de Producto de *Olla Inteligente* (para integración en el Informe Ejecutivo)  
 
 ## 1. Respuesta a la pregunta de negocio
 Cuando un usuario arma su lista de compras, la app puede sugerirle automáticamente los ingredientes que suelen acompañar lo que ya eligió mediante **reglas de asociación** extraídas de las recetas reales de Food.com. Al ordenar las sugerencias por **lift** (y no solo por frecuencia o confianza), el sistema evita recomendaciones obvias como *"sal"* o *"agua"* y propone ingredientes con afinidad culinaria real (por ejemplo, sugerir *salsa de soya* o *jengibre* cuando el usuario ya tiene *aceite de sésamo* y *ajo*).
